@@ -1,10 +1,12 @@
 # 🏥 Hospital Management System (HMS)
 
-[![Status](https://img.shields.io/badge/Status-Live-success.svg)]()
+[![Status](https://img.shields.io/badge/Status-Live-success.svg)](https://Rxhulmxhxto29.github.io/hospital-management-system/)
 [![Version](https://img.shields.io/badge/Version-2.0.0-blue.svg)]()
 [![License](https://img.shields.io/badge/License-Open--Source-orange.svg)]()
 
 A high-performance, professional Hospital Management System built with modern web technologies. This version (v2.0) features a completely overhauled UI, localized currency support, and industry-standard responsiveness.
+
+🔗 **Live Demo**: [https://Rxhulmxhxto29.github.io/hospital-management-system/](https://Rxhulmxhxto29.github.io/hospital-management-system/)
 
 ---
 
